@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #090d16;
+    color: #f1f5f9;
+    font-family: var(--font-sans);
+    user-select: none;
+    -webkit-user-select: none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mythic {
+  font-family: 'Cinzel', 'Outfit', Georgia, serif;
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes synergyPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 1px rgba(250, 204, 21, 0.7), 0 0 14px rgba(250, 204, 21, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 2px rgba(250, 204, 21, 1), 0 0 22px rgba(250, 204, 21, 0.75);
+  }
+}
+
+.synergy-preview-glow {
+  animation: synergyPulse 0.9s ease-in-out infinite;
+}

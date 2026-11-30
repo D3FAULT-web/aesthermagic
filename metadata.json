@@ -1,0 +1,8 @@
+{
+  "name": "Aether Chess: Go Go",
+  "description": "A 2D tactical auto-battler with 20 unique heroes, 8x6 isometric-tilt arena, synergies, star-up upgrades, Go-Go Blessings, and procedural audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
